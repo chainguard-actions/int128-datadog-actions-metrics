@@ -26,6 +26,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.185.0 | [`v1.185.0`](https://github.com/chainguard-actions/int128-datadog-actions-metrics/tree/v1.185.0) | [`a652650`](https://github.com/int128/datadog-actions-metrics/commit/a6526509388edb708924edb2cbd468347d049b42) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-datadog-actions-metrics/blob/v1.185.0/HARDENING.md) |
 | v1.186.0 | [`v1.186.0`](https://github.com/chainguard-actions/int128-datadog-actions-metrics/tree/v1.186.0) | [`453ea18`](https://github.com/int128/datadog-actions-metrics/commit/453ea18176f0469f6c9ee6e65a3818a866b82bf1) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-datadog-actions-metrics/blob/v1.186.0/HARDENING.md) |
 | v1.187.0 | [`v1.187.0`](https://github.com/chainguard-actions/int128-datadog-actions-metrics/tree/v1.187.0) | [`f931edb`](https://github.com/int128/datadog-actions-metrics/commit/f931edb45f0f2e886cb311031b189eb5919d159f) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-datadog-actions-metrics/blob/v1.187.0/HARDENING.md) |
+| v1.188.0 | [`v1.188.0`](https://github.com/chainguard-actions/int128-datadog-actions-metrics/tree/v1.188.0) | [`21bbac1`](https://github.com/int128/datadog-actions-metrics/commit/21bbac1e1a156c3820879da519763ee2f5764d22) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-datadog-actions-metrics/blob/v1.188.0/HARDENING.md) |
 
 ## Privacy
 
