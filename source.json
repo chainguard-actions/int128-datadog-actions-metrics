@@ -4,8 +4,13 @@
   "version": "v1.188.0",
   "commit_sha": "21bbac1e1a156c3820879da519763ee2f5764d22",
   "url": "https://github.com/int128/datadog-actions-metrics",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/int128/datadog-actions-metrics/v1.188.0/sha256-31d6c1fcbd11106e5b09f3ac829420c1540a818b8d9d4beb0da73f7c649d9b8c.tar.gz",
+    "sha256": "31d6c1fcbd11106e5b09f3ac829420c1540a818b8d9d4beb0da73f7c649d9b8c",
+    "size_bytes": 4788496
+  }
 }
